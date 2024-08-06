@@ -6,3 +6,5 @@
 * Favorite recipes
 * Rating
 * Language translations
+* Share all recipes with another user
+* Option to skip welcome page
