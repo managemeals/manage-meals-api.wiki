@@ -1,1 +1,2 @@
-Welcome to the manage-meals-api wiki!
+Welcome to the ManageMeals wiki!
+
