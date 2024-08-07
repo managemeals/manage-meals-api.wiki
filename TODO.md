@@ -14,3 +14,4 @@
 * Use with self-hosted LLM (like ollama)
 * Scale recipe
 * Import from picture
+* Import from PDF
