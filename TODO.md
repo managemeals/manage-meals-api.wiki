@@ -12,3 +12,5 @@
 * Dark mode
 * Change theme color
 * Use with self-hosted LLM (like ollama)
+* Scale recipe
+* Import from picture
