@@ -11,3 +11,4 @@
 * Cookbooks, group recipes together
 * Dark mode
 * Change theme color
+* Use with self-hosted LLM (like ollama)
