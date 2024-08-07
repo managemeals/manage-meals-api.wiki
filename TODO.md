@@ -6,7 +6,7 @@
 * Favorite recipes
 * Rating
 * Language translations
-* Share all recipes with another user
+* Multi-user, share all recipes with another user
 * Option to skip welcome page
 * Cookbooks, group recipes together
 * Dark mode
