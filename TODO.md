@@ -8,3 +8,6 @@
 * Language translations
 * Share all recipes with another user
 * Option to skip welcome page
+* Cookbooks, group recipes together
+* Dark mode
+* Change theme color
