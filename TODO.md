@@ -6,7 +6,7 @@
 * Favorite recipes
 * Rating
 * Language translations
-* Multi-user, share all recipes with another user
+* Multi-user, share all recipes (and shopping lists, etc.) with another user
 * Option to skip welcome page
 * Cookbooks, group recipes together
 * Dark mode
@@ -15,3 +15,5 @@
 * Scale recipe
 * Import from picture
 * Import from PDF
+* Collapsable steps, collapse step when finished
+* Group shopping list
